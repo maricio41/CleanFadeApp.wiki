@@ -1,0 +1,1 @@
+![dbSchema](https://github.com/maricio41/CleanFade/blob/main/projectpics/CleanFade-dbSchema%20(1).png)
